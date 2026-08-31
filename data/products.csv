@@ -1,0 +1,51 @@
+product_id,product_name,category,price,region_id,cost_price
+1,"Electronics Product 01",Electronics,6379.00,4,4975.62
+2,"Home Appliances Product 02","Home Appliances",3942.00,2,2956.50
+3,"Accessories Product 03",Accessories,771.00,5,462.60
+4,"Office Product 04",Office,1552.00,3,1086.40
+5,"Lifestyle Product 05",Lifestyle,2895.00,1,1881.75
+6,"Electronics Product 06",Electronics,13274.00,4,10353.72
+7,"Home Appliances Product 07","Home Appliances",8797.00,2,6597.75
+8,"Accessories Product 08",Accessories,1556.00,5,933.60
+9,"Office Product 09",Office,2867.00,3,2006.90
+10,"Lifestyle Product 10",Lifestyle,4990.00,1,3243.50
+11,"Electronics Product 11",Electronics,20169.00,4,15731.82
+12,"Home Appliances Product 12","Home Appliances",13652.00,2,10239.00
+13,"Accessories Product 13",Accessories,2341.00,5,1404.60
+14,"Office Product 14",Office,4182.00,3,2927.40
+15,"Lifestyle Product 15",Lifestyle,7085.00,1,4605.25
+16,"Electronics Product 16",Electronics,27064.00,4,21109.92
+17,"Home Appliances Product 17","Home Appliances",18507.00,2,13880.25
+18,"Accessories Product 18",Accessories,3126.00,5,1875.60
+19,"Office Product 19",Office,5497.00,3,3847.90
+20,"Lifestyle Product 20",Lifestyle,9180.00,1,5967.00
+21,"Electronics Product 21",Electronics,33959.00,4,26488.02
+22,"Home Appliances Product 22","Home Appliances",23362.00,2,17521.50
+23,"Accessories Product 23",Accessories,3911.00,5,2346.60
+24,"Office Product 24",Office,6812.00,3,4768.40
+25,"Lifestyle Product 25",Lifestyle,11275.00,1,7328.75
+26,"Electronics Product 26",Electronics,40854.00,4,31866.12
+27,"Home Appliances Product 27","Home Appliances",28217.00,2,21162.75
+28,"Accessories Product 28",Accessories,4696.00,5,2817.60
+29,"Office Product 29",Office,626.00,3,438.20
+30,"Lifestyle Product 30",Lifestyle,2169.00,1,1409.85
+31,"Electronics Product 31",Electronics,47749.00,4,37244.22
+32,"Home Appliances Product 32","Home Appliances",5071.00,2,3803.25
+33,"Accessories Product 33",Accessories,780.00,5,468.00
+34,"Office Product 34",Office,1941.00,3,1358.70
+35,"Lifestyle Product 35",Lifestyle,4264.00,1,2771.60
+36,"Electronics Product 36",Electronics,9643.00,4,7521.54
+37,"Home Appliances Product 37","Home Appliances",9926.00,2,7444.50
+38,"Accessories Product 38",Accessories,1565.00,5,939.00
+39,"Office Product 39",Office,3256.00,3,2279.20
+40,"Lifestyle Product 40",Lifestyle,6359.00,1,4133.35
+41,"Electronics Product 41",Electronics,16538.00,4,12899.64
+42,"Home Appliances Product 42","Home Appliances",14781.00,2,11085.75
+43,"Accessories Product 43",Accessories,2350.00,5,1410.00
+44,"Office Product 44",Office,4571.00,3,3199.70
+45,"Lifestyle Product 45",Lifestyle,8454.00,1,5495.10
+46,"Electronics Product 46",Electronics,23433.00,4,18277.74
+47,"Home Appliances Product 47","Home Appliances",19636.00,2,14727.00
+48,"Accessories Product 48",Accessories,3135.00,5,1881.00
+49,"Office Product 49",Office,5886.00,3,4120.20
+50,"Lifestyle Product 50",Lifestyle,10549.00,1,6856.85
